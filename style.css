@@ -1,0 +1,78 @@
+/* ESTILOS GENERALES */
+body{
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 0;
+}
+
+/* CABECERA */
+header{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MENÚ */
+nav{
+    background-color: darkblue;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* CONTENIDO */
+main{
+    padding: 20px;
+}
+
+section{
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* PIE DE PÁGINA */
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* EJERCICIO 3: IMPRESIÓN */
+@media print{
+
+    header{
+        display: none;
+    }
+
+    nav{
+        display: none;
+    }
+
+    footer{
+        display: none;
+    }
+
+    body{
+        font-size: 14pt;
+        margin: 20px;
+        background-color: white;
+        color: black;
+    }
+
+    main{
+        padding: 0;
+    }
+
+    section{
+        margin-bottom: 10px;
+        background-color: white;
+    }
+}
